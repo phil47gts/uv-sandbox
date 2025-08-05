@@ -1,0 +1,3153 @@
+{
+  "metrics": [
+    {
+      "standardizedMetricId": "income_statement_total_revenues",
+      "metricName": "Total Revenues",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_revenue_product",
+          "metricName": "Product",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [
+            "Revenue"
+          ],
+          "operation": "+"
+        },
+        {
+          "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+          "metricName": "Service and Other",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [
+            "Revenue"
+          ],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_cost_of_sales",
+      "metricName": "Cost of Sales",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+          "metricName": "Product",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [
+            "Cost of Revenue"
+          ],
+          "operation": "+"
+        },
+        {
+          "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+          "metricName": "Service and Other",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [
+            "Cost of Revenue"
+          ],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_gross_profit",
+      "metricName": "Gross Profit",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": true,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_gross_margin",
+          "metricName": "Gross Margin",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": false,
+          "isPerShare": false,
+          "isKeyMetric": true,
+          "headers": [],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_selling_general_and_administrative_expenses",
+      "metricName": "Selling, General & Administrative Expenses",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_sales_and_marketing",
+          "metricName": "Sales and Marketing",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [],
+          "operation": "+"
+        },
+        {
+          "asReportedMetricId": "2_income_statement_general_and_administrative",
+          "metricName": "General and Administrative",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_depreciation_and_amortization_expenses",
+      "metricName": "Depreciation & Amortization Expenses",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": []
+    },
+    {
+      "standardizedMetricId": "income_statement_research_and_development_expenses",
+      "metricName": "Research & Development Expenses",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_research_and_development",
+          "metricName": "Research and Development",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "exploration_expenses",
+      "metricName": "Exploration Expenses",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": []
+    },
+    {
+      "standardizedMetricId": "income_statement_other_operating_expenses",
+      "metricName": "Other Operating Expenses",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_impairment,_integration,_and_restructuring",
+          "metricName": "Impairment, Integration, and Restructuring",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [],
+          "operation": "+"
+        },
+        {
+          "asReportedMetricId": "2_income_statement_integration_and_restructuring",
+          "metricName": "Integration and Restructuring",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": false,
+          "headers": [],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_operating_profit",
+      "metricName": "Operating Profit",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": true,
+      "headers": [],
+      "asReportedMetrics": [
+        {
+          "asReportedMetricId": "2_income_statement_operating_income",
+          "metricName": "Operating Income",
+          "metricFormat": "number",
+          "isPointInTime": false,
+          "isCurrency": true,
+          "isPerShare": false,
+          "isKeyMetric": true,
+          "headers": [],
+          "operation": "+"
+        }
+      ]
+    },
+    {
+      "standardizedMetricId": "income_statement_interest_income",
+      "metricName": "Interest and Investment Income",
+      "metricFormat": "number",
+      "isPointInTime": true,
+      "isCurrency": true,
+      "isTotal": false,
+      "headers": [],
+      "asReportedMetrics": []
+    }
+  ],
+  "data": [
+    {
+      "periodId": "2_Annual_2024-06-30",
+      "periodType": "Annual",
+      "reportDate": "2024-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2024,
+      "calendarQuarter": 2,
+      "fiscalYear": 2024,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 245122000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 64773000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 180349000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 74114000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 15272000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 58842000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 171008000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 171008000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 32065000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 24456000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 7609000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 29510000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 29510000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 109433000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 109433000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": -1646000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": -1646000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 107787000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 107787000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 19651000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 19651000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 88136000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 88136000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 11.86,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 11.86,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 11.8,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 11.8,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7431000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7431000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7469000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7469000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2023-06-30",
+      "periodType": "Annual",
+      "reportDate": "2023-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2023,
+      "calendarQuarter": 2,
+      "fiscalYear": 2023,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 211915000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 64699000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 147216000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 65863000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 17804000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 48059000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 146052000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 146052000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 30334000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 22759000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 7575000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 27195000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 27195000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 88523000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 88523000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 788000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 788000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 89311000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 89311000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 16950000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 16950000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 72361000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 72361000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 9.72,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 9.72,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 9.68,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 9.68,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7446000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7446000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7472000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7472000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2022-06-30",
+      "periodType": "Annual",
+      "reportDate": "2022-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2022,
+      "calendarQuarter": 2,
+      "fiscalYear": 2022,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 198270000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 72732000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 125538000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 62650000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 19064000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 43586000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 135620000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 135620000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 27725000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 21825000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 5900000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 24512000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 24512000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 83383000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 83383000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 333000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 333000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 83716000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 83716000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 10978000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 10978000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 72738000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 72738000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 9.7,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 9.7,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 9.65,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 9.65,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7496000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7496000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7540000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7540000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-24-087843/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2021-06-30",
+      "periodType": "Annual",
+      "reportDate": "2021-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2021,
+      "calendarQuarter": 2,
+      "fiscalYear": 2021,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 168088000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 71074000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 97014000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 52232000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 18219000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 34013000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 115856000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 115856000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 25224000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 20117000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 5107000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 20716000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 20716000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 69916000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 69916000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 1186000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 1186000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 71102000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 71102000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 9831000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 9831000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 61271000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 61271000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/page/58/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 58
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 8.12,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 8.12,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 8.05,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 8.05,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7547000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7547000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7608000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7608000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0000950170-23-035122/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2020-06-30",
+      "periodType": "Annual",
+      "reportDate": "2020-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2020,
+      "calendarQuarter": 2,
+      "fiscalYear": 2020,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 143015000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 68041000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 74974000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 46078000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 16017000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 30061000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 96937000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 96937000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 24709000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 19598000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 5111000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 19269000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 19269000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 52959000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 52959000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 77000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 77000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 53036000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 53036000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 8755000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 8755000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 44281000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 44281000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 5.82,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 5.82,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 5.76,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 5.76,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7610000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7610000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7683000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7683000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-22-026876/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2019-06-30",
+      "periodType": "Annual",
+      "reportDate": "2019-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2019,
+      "calendarQuarter": 2,
+      "fiscalYear": 2019,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 125843000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 66069000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 59774000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 42910000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 16273000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 26637000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 82933000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 82933000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 23098000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 18213000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 4885000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 16876000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 16876000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 42959000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 42959000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 729000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 729000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 43688000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 43688000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 4448000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 4448000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 39240000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 39240000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/page/57/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 57
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 5.11,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 5.11,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 5.06,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 5.06,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7673000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7673000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7753000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7753000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-21-039151/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2018-06-30",
+      "periodType": "Annual",
+      "reportDate": "2018-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2018,
+      "calendarQuarter": 2,
+      "fiscalYear": 2018,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 110360000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 64497000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 45863000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 38353000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 15420000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 22933000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 72007000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 72007000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 22223000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 17469000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 4754000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 14726000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 14726000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 35058000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 35058000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 1416000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 1416000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 36474000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 36474000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 19903000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 19903000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 16571000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 16571000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/page/55/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 55
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 2.15,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 2.15,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 2.13,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 2.13,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7700000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7700000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7794000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7794000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-20-034944/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2017-06-30",
+      "periodType": "Annual",
+      "reportDate": "2017-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2017,
+      "calendarQuarter": 2,
+      "fiscalYear": 2017,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 96571000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 63811000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 32760000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 34261000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 15175000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 19086000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 62310000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 62310000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 19942000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 15461000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 4481000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 13037000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 13037000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_other_operating_expenses": {
+          "value": 306000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_impairment,_integration,_and_restructuring",
+              "operation": "+",
+              "value": 306000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 29025000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 29025000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 876000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 876000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 29901000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 29901000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 4412000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 4412000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 25489000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 25489000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 3.29,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 3.29,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 3.25,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 3.25,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7746000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7746000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 7832000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7832000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-19-027952/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2016-06-30",
+      "periodType": "Annual",
+      "reportDate": "2016-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2016,
+      "calendarQuarter": 2,
+      "fiscalYear": 2016,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 91154000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 67336000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 23818000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 32780000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 17880000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 14900000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 58374000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 58374000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 19198000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 14635000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 4563000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 11988000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 11988000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_other_operating_expenses": {
+          "value": 1110000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_impairment,_integration,_and_restructuring",
+              "operation": "+",
+              "value": 1110000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 26078000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 26078000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": -439000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": -439000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 25639000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 25639000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 5100000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 5100000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 20539000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 20539000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/page/51/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 51
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 2.59,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 2.59,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 2.56,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 2.56,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 7925000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 7925000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 8013000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 8013000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-18-019062/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "periodId": "2_Annual_2015-06-30",
+      "periodType": "Annual",
+      "reportDate": "2015-06-30",
+      "periodDuration": "12 Months",
+      "calendarYear": 2015,
+      "calendarQuarter": 2,
+      "fiscalYear": 2015,
+      "fiscalQuarter": 4,
+      "metricsValues": {
+        "income_statement_total_revenues": {
+          "value": 93580000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_revenue_product",
+              "operation": "+",
+              "value": 75956000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_revenue_service_and_other",
+              "operation": "+",
+              "value": 17624000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_cost_of_sales": {
+          "value": 33038000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_product",
+              "operation": "+",
+              "value": 21410000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_cost_of_revenue_service_and_other",
+              "operation": "+",
+              "value": 11628000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_gross_profit": {
+          "value": 60542000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_gross_margin",
+              "operation": "+",
+              "value": 60542000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_selling_general_and_administrative_expenses": {
+          "value": 20324000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_sales_and_marketing",
+              "operation": "+",
+              "value": 15713000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            },
+            {
+              "asReportedMetricId": "2_income_statement_general_and_administrative",
+              "operation": "+",
+              "value": 4611000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_research_and_development_expenses": {
+          "value": 12046000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_research_and_development",
+              "operation": "+",
+              "value": 12046000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_other_operating_expenses": {
+          "value": 10011000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_impairment,_integration,_and_restructuring",
+              "operation": "+",
+              "value": 10011000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_operating_profit": {
+          "value": 18161000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_operating_income",
+              "operation": "+",
+              "value": 18161000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_non_operating_income": {
+          "value": 346000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_other_income,_net",
+              "operation": "+",
+              "value": 346000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_income_before_provision_for_income_taxes": {
+          "value": 18507000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_income_before_income_taxes",
+              "operation": "+",
+              "value": 18507000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_provision_for_income_taxes": {
+          "value": 6314000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_provision_for_income_taxes",
+              "operation": "+",
+              "value": 6314000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_consolidated_net_income": {
+          "value": 12193000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "2_income_statement_net_income",
+              "operation": "+",
+              "value": 12193000000,
+              "unit": "M",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/page/49/image?ticker=MSFT&exchange=NASDAQ",
+                "pageNumber": 49
+              }
+            }
+          ]
+        },
+        "income_statement_basic_eps": {
+          "value": 1.49,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_eps",
+              "operation": "+",
+              "value": 1.49,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_eps": {
+          "value": 1.48,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_eps",
+              "operation": "+",
+              "value": 1.48,
+              "unit": "A",
+              "currency": "USD",
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_basic_weighted_average_shares_outstanding": {
+          "value": 8177000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_basic_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 8177000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        },
+        "income_statement_diluted_weighted_average_shares_outstanding": {
+          "value": 8254000000,
+          "asReportedValues": [
+            {
+              "asReportedMetricId": "income_statement_diluted_weighted_average_shares_outstanding",
+              "operation": "+",
+              "value": 8254000000,
+              "unit": "M",
+              "currency": null,
+              "source": {
+                "document": "https://api.fiscal.ai/v1/filing/0001564590-17-014900/pdf?ticker=MSFT&exchange=NASDAQ",
+                "image": null,
+                "pageNumber": null
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
