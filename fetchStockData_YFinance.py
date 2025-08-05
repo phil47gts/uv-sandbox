@@ -11,7 +11,7 @@ from openpyxl.styles.colors import Color
 
 BASE_DATA = "base data"
 FIRST_COLOURED_COLUMN = 7
-LAST_COLOURED_COLUMN = 18
+LAST_COLOURED_COLUMN = 22
 DEFAULT_COLUMN_SIZE = 8
 TESTMODE = False
 
@@ -24,23 +24,27 @@ colSpecs = [
     {'Col': 'D', 'Sz': 10 },                                            # 1yr Price Trgt
     {'Col': 'E', 'Sz': 8 },                                             # Nbr Anlsts 
     {'Col': 'F', 'Sz': 10 },                                            # Recomm 
-    {'Col': 'G', 'Sz': 8, 'Up': 15, 'Low': 8, 'Dir': 'moreIsBetter'},   # 3 yr avg ROIC 
+    {'Col': 'G', 'Sz': 8, 'Up': 30, 'Low': 10, 'Dir': 'moreIsBetter'},  # delta 
+    {'Col': 'H', 'Sz': 8, 'Up': 15, 'Low': 8, 'Dir': 'lessIsBetter'},   # P/E ratio
+    {'Col': 'I', 'Sz': 8, 'Up': 1.2, 'Low': 0.9, 'Dir': 'lessIsBetter'},# PEG ratio
+    {'Col': 'J', 'Sz': 8, 'Up': 15, 'Low': 8, 'Dir': 'moreIsBetter'},   # 3 yr avg ROIC 
     # Profitability
-    {'Col': 'H', 'Sz': 8, 'Up': 50, 'Low': 30, 'Dir': 'moreIsBetter'},  # gross margin
-    {'Col': 'I', 'Sz': 8, 'Up': 10, 'Low': 5, 'Dir': 'moreIsBetter'},   # profit margin
-    {'Col': 'J', 'Sz': 8, 'Up': 80, 'Low': 60, 'Dir': 'moreIsBetter'},  # profit quality
+    {'Col': 'K', 'Sz': 8, 'Up': 50, 'Low': 30, 'Dir': 'moreIsBetter'},  # gross margin
+    {'Col': 'L', 'Sz': 8, 'Up': 10, 'Low': 5, 'Dir': 'moreIsBetter'},   # profit margin
+    {'Col': 'M', 'Sz': 8, 'Up': 80, 'Low': 60, 'Dir': 'moreIsBetter'},  # profit quality
     # Balance sheet health
-    {'Col': 'K', 'Sz': 10, 'Up': 9, 'Low': 5, 'Dir': 'lessIsBetter'},   # debt/FCF
-    {'Col': 'L', 'Sz': 10, 'Up': 5, 'Low': 2, 'Dir': 'moreIsBetter'},   # interest coverage
+    {'Col': 'N', 'Sz': 10, 'Up': 9, 'Low': 5, 'Dir': 'lessIsBetter'},   # debt/FCF
+    {'Col': 'O', 'Sz': 10, 'Up': 5, 'Low': 2, 'Dir': 'moreIsBetter'},   # interest coverage
     # Capital intensity
-    {'Col': 'M', 'Sz': 12, 'Up': 50, 'Low': 25, 'Dir': 'lessIsBetter'}, # maintCapEx / operating CF
+    {'Col': 'P', 'Sz': 12, 'Up': 25, 'Low': 5, 'Dir': 'lessIsBetter'},  # maintCapEx / sales
+    {'Col': 'Q', 'Sz': 12, 'Up': 50, 'Low': 25, 'Dir': 'lessIsBetter'}, # maintCapEx / operating CF
     # Historical growth
-    {'Col': 'N', 'Sz': 8, 'Up': 8, 'Low': 4, 'Dir': 'moreIsBetter'},    # 3yr cagr
-    {'Col': 'O', 'Sz': 8, 'Up': 7, 'Low': 4, 'Dir': 'moreIsBetter'},    # 10yr rev cagr
-    {'Col': 'P', 'Sz': 8, 'Up': 9, 'Low': 5, 'Dir': 'moreIsBetter'},    # 10yr EPS cagr
+    {'Col': 'R', 'Sz': 8, 'Up': 8, 'Low': 4, 'Dir': 'moreIsBetter'},    # 3yr cagr
+    {'Col': 'S', 'Sz': 8, 'Up': 7, 'Low': 4, 'Dir': 'moreIsBetter'},    # 10yr rev cagr
+    {'Col': 'T', 'Sz': 8, 'Up': 9, 'Low': 5, 'Dir': 'moreIsBetter'},    # 10yr EPS cagr
     # Capital allocation
-    {'Col': 'Q', 'Sz': 8, 'Up': 15, 'Low': 8, 'Dir': 'moreIsBetter'},   # 5yr avg ROIC
-    {'Col': 'R', 'Sz': 8, 'Up': 20, 'Low': 10, 'Dir': 'moreIsBetter'}  # 5yr avg ROCE
+    {'Col': 'U', 'Sz': 8, 'Up': 15, 'Low': 8, 'Dir': 'moreIsBetter'},   # 5yr avg ROIC
+    {'Col': 'V', 'Sz': 8, 'Up': 20, 'Low': 10, 'Dir': 'moreIsBetter'}   # 5yr avg ROCE
 ]
 
 
@@ -49,18 +53,18 @@ def fetch_yf_stock_data(ptickers):
     data = []
     # append the 2nd header line + an extra blank line
     data.append({ 'Ticker': '', 'Name': '', 
-        'Curr Price': 'Valuation', '1yr Price Trgt': '', 'Nbr Anlsts': '', 'Recomm': '', 'ROIC %': '',
+        'Curr Price': 'Valuation', '1yr Price Trgt': '', 'Nbr Anlsts': '', 'Recomm': '', 'Delta': '', 'P/E': '', 'PEG': '', 'ROIC %': '',
         'Grss Mrgn %': 'Profitability', 'Prft Mrgn %': '', 'Prft Qual %': '', 
         'Debt/FCF': 'Balance Sheet Health', 'Interest Coverage': '',
-        'MaintCapEx / Oper CF' : 'Capital Intensity',
+        'MaintCapEx / Sales' : 'Capital Intensity','MaintCapEx / Oper CF' : '',
         '3yr Rev CAGR %': 'Historical growth', '10y Rev CAGR':'', '10y EPS CAGR':'', 
         '5y avg ROIC':'Capital allocation', '5y avg ROCE':''        
         })
     data.append({ 'Ticker': '', 'Name': '', 
-        'Curr Price': '', '1yr Price Trgt': '', 'Nbr Anlsts': '', 'Recomm': '', 'ROIC %': '',
+        'Curr Price': '', '1yr Price Trgt': '', 'Nbr Anlsts': '', 'Recomm': '', 'Delta': '', 'P/E': '', 'PEG': '', 'ROIC %': '',
         'Grss Mrgn %': '', 'Prft Mrgn %': '', 'Prft Qual %': '', 
         'Debt/FCF': '', 'Interest Coverage': '',
-        'MaintCapEx / Oper CF' : '',
+        'MaintCapEx / Sales' : '', 'MaintCapEx / Oper CF' : '',
         '3yr Rev CAGR %': '', '10y Rev CAGR':'', '10y EPS CAGR':'', 
         '5y avg ROIC':'', '5y avg ROCE':''        
         })
@@ -85,6 +89,8 @@ def fetch_yf_stock_data(ptickers):
             mean_target = info.get('targetMeanPrice', 'N/A')
             num_analysts = info.get('numberOfAnalystOpinions', 'N/A')
             rec_key = info.get('recommendationKey', 'N/A')
+            pe_ratio = info.get("trailingPE", None)
+            peg_ratio = info.get("pegRatio", None)
             roic = get_yf_roic(ticker, income_stmt, balance_sheet)
             gross_margin = get_yf_gross_margin(ticker, financials)
             rev_cagr = get_yf_3yr_cagr(ticker, income_stmt)
@@ -94,6 +100,7 @@ def fetch_yf_stock_data(ptickers):
                 ticker, income_stmt, cash_flow)
             interest_coverage = get_interest_coverage(ticker, income_stmt)
             maintCapex_to_operCF = get_maintCapex_to_operCF(ticker, cash_flow)
+            maintCapex_to_sales = get_maintCapex_to_sales(ticker, income_stmt, cash_flow)
 
             data.append({
                 'Ticker': ticker,
@@ -102,12 +109,16 @@ def fetch_yf_stock_data(ptickers):
                 '1yr Price Trgt': round(mean_target, 2),
                 'Nbr Anlsts': num_analysts,
                 'Recomm': rec_key,
+                'Delta': round(((mean_target-current)/current)*100, 2),
+                'P/E': pe_ratio,
+                'PEG': peg_ratio,
                 'ROIC %': roic,
                 'Grss Mrgn %': gross_margin,
                 'Prft Mrgn %': profit_margin,
                 'Prft Qual %': profit_quality,
                 'Debt/FCF': debt_to_fcf,
                 'Interest Coverage': interest_coverage,
+                'MaintCapEx / Sales': maintCapex_to_sales,
                 'MaintCapEx / Oper CF': maintCapex_to_operCF,
                 '3yr Rev CAGR %': rev_cagr
             })
@@ -198,6 +209,9 @@ def get_maintCapex_to_operCF(p_ticker_symbol, cash_flow):
     try:
         # Maintenance CapEx is not directly reported in YahooFinance, but D&A can be used as a guesstimate for it
         maint_capex = get_value(cash_flow, 'Depreciation Amortization Depletion') or 0
+        if maint_capex == 0:
+            print(f"{p_ticker_symbol} Maintenance CapEx is zero, cannot calculate maintCapex/operCF.")
+            return None
         oper_cf = get_value(cash_flow, 'Operating Cash Flow') or 0
         maintCapex_to_operCF = maint_capex / oper_cf  
         print(f"{p_ticker_symbol} maintCapex/operCF: {maintCapex_to_operCF:.2%}")
@@ -206,6 +220,22 @@ def get_maintCapex_to_operCF(p_ticker_symbol, cash_flow):
         print(f"Could not retrieve maintCapex/operCF for {p_ticker_symbol}: {e}")
         return None
 
+def get_maintCapex_to_sales(p_ticker_symbol, income_stmt, cash_flow):
+    """maintCapex_to_sales = maint_capex / sales"""
+    try:
+        # Maintenance CapEx is not directly reported in YahooFinance, but D&A can be used as a guesstimate for it
+        maint_capex = get_value(cash_flow, 'Depreciation Amortization Depletion') or 0
+        if maint_capex == 0:
+            print(f"{p_ticker_symbol} Maintenance CapEx is zero, cannot calculate maintCapex/sales.")
+            return None
+        sales = get_value(income_stmt, 'Total Revenue')
+        maintCapex_to_sales = maint_capex / sales
+        print(f"{p_ticker_symbol} maintCapex/sales: {maintCapex_to_sales:.2%}")
+        return round(maintCapex_to_sales*100, 2)
+    except Exception as e:
+        print(f"Could not retrieve maintCapex/sales for {p_ticker_symbol}: {e}")
+        return None
+    
 def get_yf_profit_quality(p_ticker_symbol, income_stmt, cash_flow):
     """profit_quality = fcf / net_profit"""
     try:
